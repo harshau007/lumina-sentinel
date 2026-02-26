@@ -1,0 +1,12 @@
+- [x] Highlight most recent in live OSINT Threat Feed
+- [x] Implement Threat Velocity Trend in Dashboard
+- [x] Implement Alerts Screen
+- [x] Create `Alerts Management` screen with status tracking (Open/Resolved)
+- [x] Implement Settings Screen
+- [x] Create `Settings/Configuration` for Domain and Keyword watchlists
+- [x] Add Multi-Source identifiers (Telegram, DarkWeb, Pastebin icons)
+- [x] Make Threat Intel More advance, interactive and detailed
+- [ ] Replace mock JSON with `Fetch` calls to real OSINT APIs (e.g., HIBP, VirusTotal)
+- [ ] Implement a **Background Cron Job** (Next.js Route Handler + Vercel Cron) to poll feeds
+- [ ] Setup **Webhooks** to trigger Sonner alerts on real-time data matches
+- [x] Implement "Export to PDF" for industry-grade reporting
